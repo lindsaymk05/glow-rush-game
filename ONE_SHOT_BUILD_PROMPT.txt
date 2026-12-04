@@ -1,0 +1,17 @@
+ONE-SHOT BUILD PROMPT — GLOW RUSH
+Paste this entire prompt into your coding agent with GDD.md and AGENT_TASKS.md available in the project folder.
+
+You are the coding agent. Build V1 of the original browser game “Glow Rush” from the attached GDD.md and AGENT_TASKS.md. Read both files first and follow them. Work in the current project folder. Create a complete, playable index.html as a single self-contained file using only HTML, CSS, and vanilla JavaScript. Do not install packages, use external assets, fetch remote resources, or add copyrighted names, characters, logos, or music.
+
+Implement the MVP and all acceptance checks in AGENT_TASKS.md. The game must have a clear title/start screen, active play, win/lose game-over screen, restart without page reload, and a credits screen that includes the exact phrase “Made with AI: ChatGPT” plus a plain-language statement of what the student made. It must support Arrow keys and WASD on desktop and touch/pointer drag on phones. Use a responsive canvas or equivalent playfield, clear HUD, 60-second round, 3 starting lives, 15 collectibles to win, chasing hazards, increasing difficulty, collision feedback, and clear visual feedback for collecting items and taking damage. Make the game usable with visible focus states and readable contrast.
+
+Keep the scope small: one screen, one core loop, one fail state. Do not add accounts, leaderboards, monetization, real-money mechanics, external APIs, analytics, or unnecessary menus. Keep code readable and add short comments around game-state transitions and input handling.
+
+Before finishing:
+1. Open or otherwise validate the generated page locally if your environment supports it.
+2. Check for JavaScript syntax errors and verify that Start, movement, collecting, collision, win/lose, restart, touch controls, and credits are wired.
+3. Fix any obvious issue you find.
+4. Do not claim a test passed unless you actually ran it.
+5. Return a concise summary of files created and any tests actually performed.
+
+Important evidence rule: preserve the first generated build as index_v1.html immediately after this one-shot run and take a screenshot of the running V1 before making any fixes. Do not overwrite that evidence copy during later playtest cycles.
